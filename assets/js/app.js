@@ -1,12 +1,12 @@
-import { t, setLang, lang, detectLang } from './i18n.js?v=14';
-import { icon } from './icons.js?v=14';
-import { isOpenAt, parseOpeningHours } from './hours.js?v=14';
+import { t, setLang, lang, detectLang } from './i18n.js?v=15';
+import { icon } from './icons.js?v=15';
+import { isOpenAt, parseOpeningHours } from './hours.js?v=15';
 import {
   CATEGORIES, buildOverpassQuery, fetchOverpass, saveArea, savedArea, toPlaces, placeName, placePhone, placeWebsite,
   displayName, placeStreet, nearStreet, cachedNearStreet, streetsFor,
   placeAddress, placeServices, placeFacts, searchPlaces, formatDistance, directionsUrl, osmUrl, distanceMeters,
-} from './data.js?v=14';
-import { fetchRoute, stepText, stepIcon, formatDuration } from './route.js?v=14';
+} from './data.js?v=15';
+import { fetchRoute, stepText, stepIcon, formatDuration } from './route.js?v=15';
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -97,7 +97,9 @@ function renderStatic() {
   document.querySelectorAll('[data-icon]').forEach((el) => {
     if (!el.dataset.iconDone) { el.innerHTML = icon(el.dataset.icon, 20); el.dataset.iconDone = '1'; }
   });
-  document.title = `GarageGPS · ${t('tagline')}`;
+  document.title = `${t('appName')} · ${t('tagline')}`;
+  document.querySelector('.brand-name').innerHTML = `${esc(t('appName'))}<b>.</b>`;
+  document.querySelector('.brand').setAttribute('aria-label', t('appName'));
   document.querySelector('meta[name=description]')?.setAttribute('content', t('metaDesc'));
 }
 
@@ -678,7 +680,7 @@ $('#detail').addEventListener('click', async (e) => {
     const url = location.href;
     const title = displayName(p, lang(), cachedNearStreet(p, lang()));
     try {
-      if (navigator.share) await navigator.share({ title, text: `${title} · GarageGPS`, url });
+      if (navigator.share) await navigator.share({ title, text: `${title} · ${t('appName')}`, url });
       else { await navigator.clipboard.writeText(url); toast(t('copied')); }
     } catch { /* user cancelled */ }
   }

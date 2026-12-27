@@ -1,12 +1,13 @@
 <div align="center">
 
-<a href="https://albaraa-mahmoud.github.io/GarageGps/"><img src="docs/banner.png" alt="GarageGPS: find the nearest garage, fast" width="100%"></a>
+<a href="https://albaraa-mahmoud.github.io/GarageGps/"><img src="docs/banner.png" alt="Warsha: find the nearest mechanic, fast" width="100%"></a>
 
-# GarageGPS
+# Warsha · ورشة
 
-**Find the nearest garage, fast.** · **اعرف أقرب جراج ليك بسرعة**
+**Find the nearest mechanic, fast.** · **اعرف أقرب ورشة ليك بسرعة**
 
 Repair shops, tyres, car parts, car wash, fuel, EV charging and parking on one map, with driving directions inside the app.
+*Warsha* (ورشة) is the Egyptian word for a car repair workshop.
 Free, no sign-up, in English and Arabic.
 
 ### [▶ Try it now](https://albaraa-mahmoud.github.io/GarageGps/) · [جرّبه بالعربي](https://albaraa-mahmoud.github.io/GarageGps/?lang=ar)

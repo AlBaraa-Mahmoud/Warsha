@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>GarageGPS · Find garages and car services near you | أقرب جراج ليك</title>
-  <meta name="description" content="Find the nearest garages, repair shops, tyres, car parts, car wash, fuel stations, EV charging and parking around you, with directions inside the app. Free, in English and Arabic.">
-  <meta name="keywords" content="garage near me, car repair near me, mechanic, tyre shop, car parts, car wash, gas station, fuel, EV charging, parking, directions, Cairo, Egypt, جراج, ورشة صيانة, ميكانيكي, كاوتش, قطع غيار, مغسلة عربيات, بنزينة, شحن كهربا, ركنة, أقرب جراج">
+  <title>Warsha · Car repair and car services near you | ورشة: أقرب ورشة ليك</title>
+  <meta name="description" content="Find the nearest repair shops, mechanics, tyres, car parts, car wash, fuel stations, EV charging and parking around you, with directions inside the app. Free, in English and Arabic.">
+  <meta name="keywords" content="Warsha, mechanic near me, car repair near me, garage near me, auto repair, tyre shop, car parts, car wash, gas station, fuel, EV charging, parking, directions, Cairo, Egypt, ورشة, ورشة صيانة, أقرب ورشة, ميكانيكي, كاوتش, قطع غيار, مغسلة عربيات, بنزينة, شحن كهربا, ركنة, جراج">
   <meta name="author" content="Albaraa Mahmoud">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://albaraa-mahmoud.github.io/GarageGps/">
@@ -14,28 +14,28 @@
   <link rel="alternate" hreflang="x-default" href="https://albaraa-mahmoud.github.io/GarageGps/">
   <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f6f4f1" media="(prefers-color-scheme: light)">
-  <meta name="application-name" content="GarageGPS">
-  <meta name="apple-mobile-web-app-title" content="GarageGPS">
+  <meta name="application-name" content="Warsha">
+  <meta name="apple-mobile-web-app-title" content="Warsha">
 
   <!-- Link previews (WhatsApp, Facebook, LinkedIn, X, Telegram, Slack) -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="GarageGPS">
+  <meta property="og:site_name" content="Warsha">
   <meta property="og:url" content="https://albaraa-mahmoud.github.io/GarageGps/">
-  <meta property="og:title" content="GarageGPS · Find garages and car services near you">
+  <meta property="og:title" content="Warsha · Find the nearest mechanic and car services">
   <meta property="og:description" content="Repair shops, tyres, parts, car wash, fuel, EV charging and parking on one map, with directions inside the app. Free, in English and Arabic.">
   <meta property="og:image" content="https://albaraa-mahmoud.github.io/GarageGps/og-image.jpg">
   <meta property="og:image:secure_url" content="https://albaraa-mahmoud.github.io/GarageGps/og-image.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="GarageGPS showing garages and a driving route on a map of Nasr City, Cairo">
+  <meta property="og:image:alt" content="Warsha showing repair shops, fuel stations and a driving route on a map of Nasr City, Cairo">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_EG">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GarageGPS · Find garages and car services near you">
+  <meta name="twitter:title" content="Warsha · Find the nearest mechanic and car services">
   <meta name="twitter:description" content="Repair shops, tyres, parts, car wash, fuel, EV charging and parking on one map, with directions inside the app.">
   <meta name="twitter:image" content="https://albaraa-mahmoud.github.io/GarageGps/og-image.jpg">
-  <meta name="twitter:image:alt" content="GarageGPS showing garages and a driving route on a map of Nasr City, Cairo">
+  <meta name="twitter:image:alt" content="Warsha showing repair shops, fuel stations and a driving route on a map of Nasr City, Cairo">
 
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -49,10 +49,10 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "GarageGPS",
-    "alternateName": "أقرب جراج ليك",
+    "name": "Warsha",
+    "alternateName": "ورشة",
     "url": "https://albaraa-mahmoud.github.io/GarageGps/",
-    "description": "Find the nearest garages, repair shops, tyres, car parts, car wash, fuel stations, EV charging and parking around you, with directions inside the app.",
+    "description": "Find the nearest repair shops, mechanics, tyres, car parts, car wash, fuel stations, EV charging and parking around you, with directions inside the app.",
     "applicationCategory": "TravelApplication",
     "operatingSystem": "Any (web browser)",
     "inLanguage": ["en", "ar"],
@@ -63,7 +63,7 @@
   }
   </script>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="assets/css/app.css?v=14">
+  <link rel="stylesheet" href="assets/css/app.css?v=15">
 </head>
 <body>
   <div class="app" id="app">
@@ -71,11 +71,11 @@
 
     <header class="topbar" id="topbar">
       <div class="topbar-row">
-        <a class="brand" href="./" aria-label="GarageGPS home">
+        <a class="brand" href="./" aria-label="Warsha home">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="6 3 20 26" width="22" height="28"><path d="M16 3c-5.5 0-10 4.3-10 9.7C6 20 16 29 16 29s10-9 10-16.3C26 7.3 21.5 3 16 3z" fill="var(--accent)"/><path d="M11.5 14.5h9M12.5 14.5l1.2-3.2c.2-.5.6-.8 1.1-.8h2.4c.5 0 .9.3 1.1.8l1.2 3.2M12 14.5v2.5M20 14.5v2.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
           </span>
-          <span class="brand-name">Garage<b>GPS</b></span>
+          <span class="brand-name">Warsha<b>.</b></span>
         </a>
         <form class="search" id="searchForm" role="search" autocomplete="off">
           <span class="search-ico" data-icon="search"></span>
@@ -138,7 +138,7 @@
   </div>
 
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script type="module" src="assets/js/app.js?v=14"></script>
-  <noscript><p style="padding:24px;font-family:sans-serif">GarageGPS needs JavaScript to show the map.</p></noscript>
+  <script type="module" src="assets/js/app.js?v=15"></script>
+  <noscript><p style="padding:24px;font-family:sans-serif">Warsha needs JavaScript to show the map.</p></noscript>
 </body>
 </html>

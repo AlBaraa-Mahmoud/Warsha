@@ -1,7 +1,7 @@
 {
-  "name": "GarageGPS",
-  "short_name": "GarageGPS",
-  "description": "Find the nearest garages, repair shops, tyres, car parts, car wash, fuel, EV charging and parking, with directions inside the app. English and Arabic.",
+  "name": "Warsha",
+  "short_name": "Warsha",
+  "description": "Find the nearest repair shops, mechanics, tyres, car parts, car wash, fuel, EV charging and parking, with directions inside the app. English and Arabic.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

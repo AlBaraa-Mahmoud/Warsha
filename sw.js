@@ -1,6 +1,6 @@
-// Caches the app shell so GarageGPS opens fast and installs as an app.
+// Caches the app shell so Warsha opens fast and installs as an app.
 // Map tiles and place data always come from the network.
-const CACHE = 'garagegps-v14';
+const CACHE = 'garagegps-v15';
 const SHELL = [
   './',
   'index.html',

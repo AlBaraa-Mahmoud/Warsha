@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://albaraa-mahmoud.github.io/GarageGps/"><img src="docs/banner.png" alt="Warsha: find the nearest mechanic, fast" width="100%"></a>
+<a href="https://albaraa-mahmoud.github.io/Warsha/"><img src="docs/banner.png" alt="Warsha: find the nearest mechanic, fast" width="100%"></a>
 
 # Warsha · ورشة
 
@@ -10,7 +10,7 @@ Repair shops, tyres, car parts, car wash, fuel, EV charging and parking on one m
 *Warsha* (ورشة) is the Egyptian word for a car repair workshop.
 Free, no sign-up, in English and Arabic.
 
-### [▶ Try it now](https://albaraa-mahmoud.github.io/GarageGps/) · [جرّبه بالعربي](https://albaraa-mahmoud.github.io/GarageGps/?lang=ar)
+### [▶ Try it now](https://albaraa-mahmoud.github.io/Warsha/) · [جرّبه بالعربي](https://albaraa-mahmoud.github.io/Warsha/?lang=ar)
 
 ![Works on any phone](https://img.shields.io/badge/works%20on-any%20phone%20browser-ff5e1a)
 ![English and Arabic](https://img.shields.io/badge/language-English%20%7C%20Arabic-16181d)
@@ -62,8 +62,8 @@ These are free community servers. When they're busy the app says so and offers *
 It's a static site with no build step.
 
 ```bash
-git clone https://github.com/AlBaraa-Mahmoud/GarageGps.git
-cd GarageGps
+git clone https://github.com/AlBaraa-Mahmoud/Warsha.git
+cd Warsha
 python3 -m http.server 5173   # or: npm start
 ```
 
